@@ -1,4 +1,4 @@
-# Roza Dance (site nou)
+# Roza Dance
 
 Next.js + TypeScript. Tot conținutul (cursuri, program, tarife, echipă, blog) e în `content/site.ts`.
 
