@@ -9,8 +9,17 @@ export default function DespreNoi() {
       <section className="page-head wrap">
         <p className="eyebrow">Despre noi</p>
         <h1 className="h1">Cine <em>suntem?</em></h1>
-        <div className="prose" style={{ marginTop: 28 }}>
-          {about.map((p) => <p key={p}>{p}</p>)}
+        <p className="about-intro">{about.intro}</p>
+        <div className="about-cols">
+          <div className="about-text">
+            <h2 className="eyebrow">Povestea noastră</h2>
+            {about.story.map((p) => <p key={p}>{p}</p>)}
+          </div>
+          <div className="about-text about-mission">
+            <h2 className="eyebrow">Ce ne propunem</h2>
+            <p>{about.mission}</p>
+            <p className="about-motto">{about.motto}</p>
+          </div>
         </div>
       </section>
 
@@ -50,12 +59,13 @@ export default function DespreNoi() {
         <div className="wrap">
           <h2 className="h2">Să ne <em>lăudăm?</em></h2>
           <p className="lead" style={{ marginTop: 20 }}>Lăsăm pe alții să ne laude, că noi suntem modești.</p>
-          <div className="hero-actions" style={{ alignItems: "center", marginBottom: 40 }}>
-            <a href={google.writeUrl} target="_blank" rel="noreferrer" className="btn btn-primary">Lasă o recenzie pe Google</a>
-            <a href={google.reviewsUrl} target="_blank" rel="noreferrer" className="btn btn-light">
-              <span aria-hidden style={{ color: "var(--rose)" }}>★★★★★</span> {google.rating} pe Google
-            </a>
-          </div>
+          <p className="google-rating">
+            <span className="stars-row" aria-hidden>★★★★★</span> {google.rating} pe Google ·{" "}
+            <a href={google.reviewsUrl} target="_blank" rel="noreferrer">vezi toate recenziile</a>
+          </p>
+          <a href={google.writeUrl} target="_blank" rel="noreferrer" className="btn btn-primary" style={{ marginBottom: 40 }}>
+            Lasă o recenzie pe Google
+          </a>
           <div className="quotes">
             {reviews.map((r, i) => (
               <figure key={i} className="card">

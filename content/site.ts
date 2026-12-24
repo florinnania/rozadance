@@ -77,10 +77,17 @@ export const shows = {
   note: "Reducere de 20% la orice spectacol dacă alegi și un pachet pentru dansul mirilor.",
 };
 
-export const about = [
-  "Acum nouă ani am pășit, cu inocența specifică vârstei, pe același ring de dans. Mădălina, dansatoare veterană, Dante, la început de drum. În octombrie 2017, pe malul mării, am spus câte un „DA” hotărât unui parteneriat dominat de dragoste, înțelegere, ambiție și dorința de a crește împreună. Pasiunea pentru dans ne-a adus laolaltă și ne-a ghidat în viață, ca un prieten vechi. Astfel, ca o extensie naturală a tot ce iubim, a apărut școala de dans Roza Dance, un business de familie, susținut de oameni cu valori puternice.",
-  "Școala noastră își propune să răspundă nevoilor omului modern, ale familiilor, ale oamenilor speciali: mișcare multă, ritm ce clocotește pe sub piele, râsete cu gura până la urechi, în cuvinte clasice, „o minte sănătoasă într-un corp sănătos”.",
-];
+export const about = {
+  intro:
+    "Cu mulți ani în urmă am pășit, cu inocența specifică vârstei, pe același ring de dans. Mădălina, dansatoare veterană, Dante, la început de drum.",
+  story: [
+    "În octombrie 2017, pe malul mării, am spus câte un „DA” hotărât unui parteneriat dominat de dragoste, înțelegere, ambiție și dorința de a crește împreună.",
+    "Pasiunea pentru dans ne-a adus laolaltă și ne-a ghidat în viață, ca un prieten vechi. Astfel, ca o extensie naturală a tot ce iubim, a apărut școala de dans Roza Dance, un business de familie, susținut de oameni cu valori puternice.",
+  ],
+  mission:
+    "Școala noastră își propune să răspundă nevoilor omului modern, ale familiilor, ale oamenilor speciali: mișcare multă, ritm ce clocotește pe sub piele, râsete cu gura până la urechi, în cuvinte clasice:",
+  motto: "„O minte sănătoasă într-un corp sănătos”",
+};
 
 const placeId = "ChIJT1zgZ9T4sUAR46vrJF5WDP8"; // fișa Google „Roza Dance - Cursuri dans”
 

@@ -160,6 +160,16 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .why { display: grid; gap: 12px; }
 .why h3 { font-family: var(--display); font-size: 26px; font-weight: 500; }
 
+/* Despre noi */
+.about-intro { font-family: var(--display); font-size: clamp(24px, 3.4vw, 38px); line-height: 1.3; letter-spacing: -0.01em; max-width: 28em; margin-top: 28px; }
+.about-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px 48px; margin-top: 48px; align-items: start; }
+.about-text { display: grid; gap: 16px; font-size: 18px; line-height: 1.65; color: var(--ink-2); }
+.about-mission { background: var(--rose-soft); color: var(--ink); border-radius: var(--radius); padding: 28px; }
+.about-motto { font-family: var(--display); font-style: italic; font-size: 26px; line-height: 1.25; color: var(--rose-deep); }
+.google-rating { margin-block: 28px 20px; }
+.google-rating .stars-row { color: #ff8a9b; letter-spacing: 2px; margin-right: 6px; }
+.google-rating a { text-decoration: underline; text-underline-offset: 3px; }
+
 /* Recomandări */
 .quotes { columns: 300px 3; column-gap: 16px; }
 .quotes figure { break-inside: avoid; margin-bottom: 16px; }
