@@ -163,6 +163,9 @@ button, input, select, textarea { font: inherit; color: inherit; }
 /* Recomandări */
 .quotes { columns: 300px 3; column-gap: 16px; }
 .quotes figure { break-inside: avoid; margin-bottom: 16px; }
+.quotes blockquote { white-space: pre-line; overflow-wrap: anywhere; }
+.quotes .stars { margin-bottom: 12px; font-size: 14px; color: #bfb2aa; }
+.quotes .stars span { color: #ff8a9b; }
 .quotes figcaption { margin-top: 16px; font-weight: 600; color: #ff8a9b; }
 
 /* Program */

@@ -2,13 +2,14 @@
 
 import { useCallback, useEffect, useState } from "react";
 import type { Content } from "@/lib/content";
-import { CoursesEditor, PricesEditor, ScheduleEditor, TeamEditor } from "./editors";
+import { CoursesEditor, PricesEditor, ReviewsEditor, ScheduleEditor, TeamEditor } from "./editors";
 
 const TABS = [
   { id: "orar", label: "Orar", Editor: ScheduleEditor },
   { id: "cursuri", label: "Cursuri", Editor: CoursesEditor },
   { id: "tarife", label: "Tarife", Editor: PricesEditor },
   { id: "echipa", label: "Echipa", Editor: TeamEditor },
+  { id: "recenzii", label: "Recenzii", Editor: ReviewsEditor },
 ];
 
 type Publish = "none" | "pending" | "ok" | "failed" | "unknown";

@@ -15,7 +15,8 @@ export type Course = {
 export type PriceItem = { id: string; name: string; detail?: string; price: number; payable?: boolean };
 export type PriceGroup = { title: string; items: PriceItem[]; notes: string[] };
 export type Member = { name: string; role: string; bio: string };
-export type Content = { schedule: Day[]; courses: Course[]; priceGroups: PriceGroup[]; team: Member[] };
+export type Review = { name: string; text: string; google?: boolean }; // google: recenzie de 5 stele de pe Google
+export type Content = { schedule: Day[]; courses: Course[]; priceGroups: PriceGroup[]; team: Member[]; reviews: Review[] };
 
 export const DAYS = ["Luni", "Marți", "Miercuri", "Joi", "Vineri", "Sâmbătă", "Duminică"];
 
@@ -161,5 +162,15 @@ export function parseContent(input: unknown): Content {
     };
   });
 
-  return { schedule, courses, priceGroups, team };
+  const reviews = list(root.reviews, "Recenzii").map((r): Review => {
+    const review = obj(r, "Recenzii");
+    const name = required(review.name, "Recenzii, nume");
+    return {
+      name,
+      text: required(review.text, `Recenzia de la ${name}, text`, 4000),
+      ...(review.google === true ? { google: true } : {}),
+    };
+  });
+
+  return { schedule, courses, priceGroups, team, reviews };
 }

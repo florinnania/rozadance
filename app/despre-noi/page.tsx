@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { about, google, team, testimonials } from "@/content/site";
+import { about, google, reviews, team } from "@/content/site";
 
 export const metadata: Metadata = { title: "Despre noi" };
 
@@ -57,10 +57,11 @@ export default function DespreNoi() {
             </a>
           </div>
           <div className="quotes">
-            {testimonials.map((t) => (
-              <figure key={t.name} className="card">
-                <blockquote>{t.text}</blockquote>
-                <figcaption>{t.name}</figcaption>
+            {reviews.map((r, i) => (
+              <figure key={i} className="card">
+                {r.google && <p className="stars"><span role="img" aria-label="5 stele din 5">★★★★★</span> pe Google</p>}
+                <blockquote>{r.text}</blockquote>
+                <figcaption>{r.name}</figcaption>
               </figure>
             ))}
           </div>

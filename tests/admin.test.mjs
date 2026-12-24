@@ -48,6 +48,12 @@ test("orele se sortează", () => {
   assert.equal(parseContent(c).schedule[0].slots[0].title, "Dimineața");
 });
 
+test("doar recenziile bifate sunt marcate ca fiind de pe Google", () => {
+  const c = load();
+  c.reviews = [{ name: "A", text: "x", google: true }, { name: "B", text: "y", google: false }, { name: "C", text: "z", google: "da" }];
+  assert.deepEqual(plain(parseContent(c).reviews), [{ name: "A", text: "x", google: true }, { name: "B", text: "y" }, { name: "C", text: "z" }]);
+});
+
 test("datele greșite sunt refuzate", () => {
   const bad = [
     (c) => (c.priceGroups[0].items[0].price = 0),
@@ -60,6 +66,8 @@ test("datele greșite sunt refuzate", () => {
     (c) => (c.courses = []),
     (c) => (c.team[0].name = "  "),
     (c) => delete c.team,
+    (c) => delete c.reviews,
+    (c) => (c.reviews[0].text = " "),
   ];
   for (const change of bad) {
     const c = load();

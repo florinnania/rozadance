@@ -1,11 +1,11 @@
-// Conținutul fix al site-ului. Orarul, cursurile, tarifele și echipa stau în data.json și se modifică din /admin.
+// Conținutul fix al site-ului. Orarul, cursurile, tarifele, echipa și recenziile stau în data.json și se modifică din /admin.
 // Sursa: rozadance.ro (preluat în decembrie 2026). Textele sunt rescrise, faptele sunt cele de pe site.
 
 import data from "./data.json";
 import type { Content } from "@/lib/content";
 
 export type { Course } from "@/lib/content";
-export const { schedule, courses, priceGroups, team } = data as Content;
+export const { schedule, courses, priceGroups, team, reviews } = data as Content;
 
 export const site = {
   name: "Roza Dance",
@@ -89,34 +89,6 @@ export const google = {
   reviewsUrl: `https://www.google.com/maps/place/?q=place_id:${placeId}`,
   writeUrl: `https://search.google.com/local/writereview?placeid=${placeId}`,
 };
-
-// Recomandări preluate cuvânt cu cuvânt de pe site-ul vechi (rozadance.ro/despre-noi).
-export const testimonials = [
-  {
-    name: "Szabolcs Szakacs",
-    text: "Dragilor, mergeti pe mana Madalinei... Fata e o zapacita scumpa, plina de energie pozitiva si cu o creativitate coplesitoare. Ne-am distrat maxim, am invatat sa dansam... si chiar ne-a placut (mare lucru sa zic asta). Recomand cu mare drag! Ca idee, noi am mers pe mana ei cu dansul mirilor, pe melodia \"Don't stop me now\" (Queen). Imaginati-va putin cat de mult ne-am distrat :) Recomand s-o puneti la incercare, s-o provocati cu ceva mai neobisnuit. Rezultatul o sa va surprinda cu siguranta!",
-  },
-  {
-    name: "Alina Virlan",
-    text: "Oameni minunați cu o inima mare - înainte de profesor mai întâi prieten! Mulțumim pentru dansul mirilor pe care l-am învățat de la Mădălina și pentru toate ponturile pentru a avea un dans de succes! Sunteți minunați!",
-  },
-  {
-    name: "Cristina Florenta Emin",
-    text: "Atata energie pozitiva emanata de o singura persoana rar mai gasesti ! Multumim din suflet Madalina pentru coregrafia de la dansul mirilor si cu mare drag am repeta experienta !",
-  },
-  {
-    name: "Corina Maria",
-    text: "Oameni cu suflet frumos alaturi de care am invatat un dans admirat de toata lumea. Recomand din toata inima! Cei mai simpatici!",
-  },
-  {
-    name: "Beatrix Ilya",
-    text: "Madalina a creat pentru noi o coregrafie complexa ( asa cum ne-am dorit) si, cu rabdare si entuziasm, ne- a ajutat sa o invatam astfel incat dansul mirilor sa nu fie un stres, ci o placere pentru noi. Multumim si recomandam cu drag cursurile ei de dans!",
-  },
-  {
-    name: "Chimigeru Alsacia Alexandra",
-    text: "Madalina a reusit sa realizeze dansul mirilor, sa ne certe sa il invatam si sa iasa perfect in doar 5 sedinte, cu 8 zile inaintea evenimentului si cu asta consider ca spun tot....ce o poate recomanda mai mult de atat?:))) Energica este putin spus!! Zambitoare si talentata, este cu siguranta o placere sa o ai in preajma. Mult succes va doresc fiindca il meritati din plin.",
-  },
-];
 
 export const posts = [
   {

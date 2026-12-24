@@ -6,8 +6,8 @@ body:has(.admin) { padding-bottom: 0; }
 .adm-center { max-width: 400px; margin: 18vh auto 0; }
 .adm-top, .adm-top span { display: flex; align-items: center; justify-content: space-between; gap: 18px; }
 .adm-top a, .adm-top button { background: none; border: 0; font-size: 15px; text-decoration: underline; min-height: 44px; display: inline-flex; align-items: center; cursor: pointer; }
-.adm-tabs { position: sticky; top: 0; z-index: 5; display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; padding-block: 10px; background: var(--bg); }
-.adm-tabs button { height: 46px; border: 0; border-radius: 12px; background: var(--bg-2); font-weight: 600; font-size: 15px; cursor: pointer; }
+.adm-tabs { position: sticky; top: 0; z-index: 5; display: grid; grid-template-columns: repeat(5, auto); gap: 4px; padding-block: 10px; background: var(--bg); }
+.adm-tabs button { height: 46px; border: 0; border-radius: 12px; background: var(--bg-2); font-weight: 600; font-size: 14px; cursor: pointer; }
 .adm-tabs button[aria-current] { background: var(--ink); color: var(--bg); }
 .adm-status { font-size: 15px; padding-block: 6px; }
 .adm-body { padding-block: 12px 28px; }

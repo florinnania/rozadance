@@ -481,5 +481,31 @@
       "role": "Instructor shuffle dance",
       "bio": "Instructor shuffle dance"
     }
+  ],
+  "reviews": [
+    {
+      "name": "Szabolcs Szakacs",
+      "text": "Dragilor, mergeti pe mana Madalinei... Fata e o zapacita scumpa, plina de energie pozitiva si cu o creativitate coplesitoare. Ne-am distrat maxim, am invatat sa dansam... si chiar ne-a placut (mare lucru sa zic asta). Recomand cu mare drag! Ca idee, noi am mers pe mana ei cu dansul mirilor, pe melodia \"Don't stop me now\" (Queen). Imaginati-va putin cat de mult ne-am distrat :) Recomand s-o puneti la incercare, s-o provocati cu ceva mai neobisnuit. Rezultatul o sa va surprinda cu siguranta!"
+    },
+    {
+      "name": "Alina Virlan",
+      "text": "Oameni minunați cu o inima mare - înainte de profesor mai întâi prieten! Mulțumim pentru dansul mirilor pe care l-am învățat de la Mădălina și pentru toate ponturile pentru a avea un dans de succes! Sunteți minunați!"
+    },
+    {
+      "name": "Cristina Florenta Emin",
+      "text": "Atata energie pozitiva emanata de o singura persoana rar mai gasesti ! Multumim din suflet Madalina pentru coregrafia de la dansul mirilor si cu mare drag am repeta experienta !"
+    },
+    {
+      "name": "Corina Maria",
+      "text": "Oameni cu suflet frumos alaturi de care am invatat un dans admirat de toata lumea. Recomand din toata inima! Cei mai simpatici!"
+    },
+    {
+      "name": "Beatrix Ilya",
+      "text": "Madalina a creat pentru noi o coregrafie complexa ( asa cum ne-am dorit) si, cu rabdare si entuziasm, ne- a ajutat sa o invatam astfel incat dansul mirilor sa nu fie un stres, ci o placere pentru noi. Multumim si recomandam cu drag cursurile ei de dans!"
+    },
+    {
+      "name": "Chimigeru Alsacia Alexandra",
+      "text": "Madalina a reusit sa realizeze dansul mirilor, sa ne certe sa il invatam si sa iasa perfect in doar 5 sedinte, cu 8 zile inaintea evenimentului si cu asta consider ca spun tot....ce o poate recomanda mai mult de atat?:))) Energica este putin spus!! Zambitoare si talentata, este cu siguranta o placere sa o ai in preajma. Mult succes va doresc fiindca il meritati din plin."
+    }
   ]
 }

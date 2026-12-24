@@ -143,3 +143,28 @@ export function TeamEditor({ content, onChange }: Props) {
     </ListEditor>
   );
 }
+
+export function ReviewsEditor({ content, onChange }: Props) {
+  return (
+    <ListEditor
+      items={content.reviews}
+      onChange={(reviews) => onChange({ reviews })}
+      blank={() => ({ name: "", text: "" })}
+      addLabel="Adaugă recenzie"
+      title={(r) => r.name}
+      subtitle={(r) => (r.google ? "★★★★★ Google · " : "") + (r.text.length > 70 ? `${r.text.slice(0, 70)}…` : r.text)}
+      confirmDelete={(r) => `Ștergi recenzia de la „${r.name || "fără nume"}”?`}
+    >
+      {(r, patch) => (
+        <>
+          <Field label="Nume" value={r.name} onChange={(name) => patch({ name })} />
+          <Field label="Text" rows={7} hint="Copiază textul exact cum l-a scris persoana." value={r.text} onChange={(text) => patch({ text })} />
+          <label className="adm-check">
+            <input type="checkbox" checked={Boolean(r.google)} onChange={(e) => patch({ google: e.target.checked })} />
+            Recenzie de 5 stele de pe Google
+          </label>
+        </>
+      )}
+    </ListEditor>
+  );
+}

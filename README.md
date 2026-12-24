@@ -1,6 +1,6 @@
 # Roza Dance
 
-Next.js + TypeScript. Orarul, cursurile, tarifele și echipa sunt în `content/data.json` și se modifică din `/admin`. Restul conținutului (contact, blog, spectacole) e în `content/site.ts`.
+Next.js + TypeScript. Orarul, cursurile, tarifele, echipa și recenziile sunt în `content/data.json` și se modifică din `/admin`. Restul conținutului (contact, blog, spectacole) e în `content/site.ts`.
 
 ## Pornire locală
 
