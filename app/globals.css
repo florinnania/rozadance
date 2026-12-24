@@ -76,9 +76,8 @@ button, input, select, textarea { font: inherit; color: inherit; }
   backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
   border-bottom: 1px solid color-mix(in srgb, var(--line) 60%, transparent);
 }
-.header-in { display: flex; align-items: center; justify-content: space-between; height: 68px; }
-.logo { font-family: var(--display); font-size: 26px; font-weight: 600; letter-spacing: -0.02em; }
-.logo span { color: var(--rose); font-style: italic; }
+.header-in { display: flex; align-items: center; justify-content: space-between; height: 88px; }
+.logo img { height: 78px; width: auto; }
 .nav { display: flex; gap: 28px; font-weight: 500; font-size: 15px; }
 .nav a { opacity: .75; transition: opacity .2s; }
 .nav a:hover, .nav a[aria-current="page"] { opacity: 1; }

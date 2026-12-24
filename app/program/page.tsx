@@ -10,11 +10,11 @@ export default function Program() {
       <section className="page-head wrap">
         <p className="eyebrow">Program</p>
         <h1 className="h1">Săptămâna <em>la sală</em></h1>
-        <p className="lead">Toate grupele, de luni până vineri, seara. Lecțiile private se programează separat, telefonic.</p>
+        <p className="lead">Toate grupele, zi cu zi. Lecțiile private se programează separat, telefonic.</p>
       </section>
       <section className="section-tight" style={{ paddingTop: 0 }}>
         <div className="wrap">
-          {schedule.map((d) => (
+          {schedule.filter((d) => d.slots.length > 0).map((d) => (
             <div key={d.day} className="day">
               <h3>{d.day}</h3>
               <div className="slots">

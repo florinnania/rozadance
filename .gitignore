@@ -1,0 +1,10 @@
+node_modules/
+.next/
+.open-next/
+.wrangler/
+out/
+next-env.d.ts
+*.tsbuildinfo
+.env*
+.dev.vars*
+!.env.example

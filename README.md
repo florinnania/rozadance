@@ -1,6 +1,6 @@
 # Roza Dance
 
-Next.js + TypeScript. Tot conținutul (cursuri, program, tarife, echipă, blog) e în `content/site.ts`.
+Next.js + TypeScript. Orarul, cursurile, tarifele și echipa sunt în `content/data.json` și se modifică din `/admin`. Restul conținutului (contact, blog, spectacole) e în `content/site.ts`.
 
 ## Pornire locală
 
@@ -11,14 +11,36 @@ npm run dev
 
 Deschide http://localhost:3000.
 
-## Publicare pe Vercel
+## Publicare pe Cloudflare Workers
 
-1. Urcă proiectul pe GitHub.
-2. În Vercel: **Add New → Project**, alege repo-ul. Setările implicite merg.
-3. Adaugă variabilele din `.env.example` în **Settings → Environment Variables**.
-4. La **Settings → Domains** adaugi `rozadance.ro` și schimbi DNS-ul la registrar cum îți arată Vercel.
+Configurarea e în `wrangler.jsonc` și `open-next.config.ts` (adaptorul OpenNext).
 
-Site-ul încasează bani, deci e uz comercial: pe Vercel ai nevoie de planul Pro.
+```bash
+npm run preview:cf     # build + rulare locală ca pe Cloudflare
+npx wrangler login     # o singură dată
+npm run deploy:cf      # build + publicare
+```
+
+1. Rulează `npm run deploy:cf`. Nu folosi direct `wrangler deploy`: sare peste popularea cache-ului.
+2. În Cloudflare, la worker-ul `rozadance` → **Settings → Variables and Secrets**, adaugă `SITE_URL`, `NETOPIA_API_KEY`, `NETOPIA_POS_SIGNATURE`, `NETOPIA_PUBLIC_KEY` (cheile ca **Secret**) și, abia la plăți reale, `NETOPIA_LIVE=true`.
+3. Pentru publicare automată la fiecare push pe `main`, adaugă în GitHub → **Settings → Secrets and variables → Actions**: `CLOUDFLARE_API_TOKEN` (șablonul „Edit Cloudflare Workers”) și `CLOUDFLARE_ACCOUNT_ID`. Fără ele, salvările din admin nu ajung pe site.
+4. Adaugă domeniul `rozadance.ro` în Cloudflare, schimbă nameserverele la registrar, apoi leagă-l la worker din **Settings → Domains & Routes**.
+
+Planul Free are limite de 100.000 de cereri/zi, 10 ms CPU per cerere și 3 MB (comprimat) pentru worker. Dacă nu ajung, planul plătit pornește de la 5 $/lună.
+
+## Admin
+
+La `/admin`, cu o singură parolă. Fiecare salvare e un commit în `content/data.json`, care pornește republicarea; pagina arată dacă a reușit.
+
+Secrete necesare pe worker:
+
+```bash
+openssl rand -base64 24                 # generează parola (minimum 20 de caractere)
+npx wrangler secret put ADMIN_PASSWORD
+npx wrangler secret put GITHUB_TOKEN
+```
+
+`GITHUB_TOKEN` e un token GitHub „fine-grained”, doar pentru acest repo, cu **Contents: Read and write** și **Actions: Read**. Când expiră, adminul nu mai poate citi sau salva. Schimbarea parolei închide toate sesiunile.
 
 ## Plăți NETOPIA
 

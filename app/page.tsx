@@ -24,7 +24,7 @@ export default function Home() {
             <Link href="/program" className="btn btn-ghost">Vezi programul</Link>
           </div>
           <div className="hero-meta">
-            <div><strong>11</strong>cursuri diferite</div>
+            <div><strong>{courses.length}</strong>cursuri diferite</div>
             <div><strong>4–12 ani</strong>grupe pentru copii</div>
             <div><strong>2 min</strong>de metroul Ștefan cel Mare</div>
           </div>

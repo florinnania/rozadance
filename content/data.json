@@ -1,0 +1,480 @@
+{
+  "schedule": [
+    {
+      "day": "Luni",
+      "slots": [
+        {
+          "time": "19:00–20:00",
+          "title": "Dansuri populare",
+          "level": "Începători",
+          "course": "dansuri-populare"
+        },
+        {
+          "time": "20:00–21:00",
+          "title": "Shuffle adulți",
+          "level": "Intermediar",
+          "note": "cu Ana",
+          "course": "shuffle"
+        },
+        {
+          "time": "21:00–22:00",
+          "title": "Shuffle adulți",
+          "level": "Începători",
+          "course": "shuffle"
+        }
+      ]
+    },
+    {
+      "day": "Marți",
+      "slots": [
+        {
+          "time": "19:00–20:00",
+          "title": "Dansuri populare",
+          "level": "Avansați",
+          "course": "dansuri-populare"
+        },
+        {
+          "time": "20:00–21:00",
+          "title": "Shuffle adulți",
+          "level": "Intermediar",
+          "note": "cu Ana",
+          "course": "shuffle"
+        }
+      ]
+    },
+    {
+      "day": "Miercuri",
+      "slots": [
+        {
+          "time": "18:00–19:00",
+          "title": "Grupa copii 8–12 ani",
+          "note": "Coregrafii tematice, Shuffle",
+          "course": "copii"
+        },
+        {
+          "time": "19:00–20:00",
+          "title": "Tribal Fusion / Belly Dance",
+          "note": "Sala 2"
+        },
+        {
+          "time": "19:00–20:00",
+          "title": "Shuffle adulți",
+          "level": "Avansați",
+          "course": "shuffle"
+        },
+        {
+          "time": "20:00–21:00",
+          "title": "Hip Hop 13+",
+          "level": "Începători",
+          "course": "commercial-dance"
+        }
+      ]
+    },
+    {
+      "day": "Joi",
+      "slots": [
+        {
+          "time": "19:00–20:00",
+          "title": "Latino și Societate",
+          "level": "Intermediar",
+          "note": "Rock and roll, samba, tango argentinian, vals",
+          "course": "latino"
+        },
+        {
+          "time": "20:00–21:00",
+          "title": "Dansuri populare",
+          "level": "Începători",
+          "course": "dansuri-populare"
+        }
+      ]
+    },
+    {
+      "day": "Vineri",
+      "slots": [
+        {
+          "time": "18:00–19:00",
+          "title": "Step Dance Aerobic"
+        }
+      ]
+    },
+    {
+      "day": "Sâmbătă",
+      "slots": []
+    },
+    {
+      "day": "Duminică",
+      "slots": []
+    }
+  ],
+  "courses": [
+    {
+      "slug": "dansuri-de-societate",
+      "title": "Dansuri de societate",
+      "short": "Valsul, tangoul și eleganța sălii de bal.",
+      "audience": "Copii și adulți",
+      "body": [
+        "Dansurile standard te învață ținuta, conducerea în pereche și plăcerea de a te mișca elegant pe muzică.",
+        "Lucrăm atât în grupe, cât și individual, inclusiv pentru dansul mirilor și pentru evenimente."
+      ],
+      "dances": [
+        "Vals lent",
+        "Vals vienez",
+        "Tango de societate",
+        "Tango argentinian"
+      ]
+    },
+    {
+      "slug": "latino",
+      "title": "Grupe de latino",
+      "short": "Ritm, energie și mult zâmbet.",
+      "audience": "Copii și adulți",
+      "body": [
+        "Dansurile latino sunt cel mai rapid drum spre o seară bună: pași de bază simpli, muzică pe care o recunoști și multă libertate.",
+        "Grupa de Latino și Societate (nivel intermediar) combină ambele lumi."
+      ],
+      "dances": [
+        "Salsa",
+        "Bachata",
+        "Samba",
+        "Cha-cha",
+        "Rumba",
+        "Paso doble",
+        "Jive",
+        "Boogie woogie",
+        "Charleston",
+        "West coast swing",
+        "Polka",
+        "Country line"
+      ]
+    },
+    {
+      "slug": "dansuri-populare",
+      "title": "Dansuri populare",
+      "short": "Peste 30 de dansuri, de la horă la sârbă.",
+      "audience": "Adulți, nivel începător, intermediar și avansat",
+      "body": [
+        "Grupele de populare sunt pentru cei care vor să se simtă în largul lor la orice nuntă sau petrecere.",
+        "Modulele de populare durează o lună."
+      ],
+      "dances": [
+        "Hora",
+        "Sârba",
+        "Sârba-n doi",
+        "Ungurica",
+        "Bătuta moldovenească",
+        "Brâul de la Făgăraș",
+        "Brașoveanca",
+        "Geampara",
+        "Ghimpele",
+        "Ofițereasca",
+        "Pamporea",
+        "Paidușca",
+        "Sirtaki",
+        "Hangul de la Cahul"
+      ]
+    },
+    {
+      "slug": "copii",
+      "title": "Grupe pentru copii",
+      "short": "Mișcare, coordonare și lucru în echipă.",
+      "audience": "Copii între 4 și 12 ani",
+      "body": [
+        "Copiii învață dansuri de societate, latino și populare, plus coregrafii tematice.",
+        "Dansul îi ajută să lucreze în echipă și să-și dezvolte coordonarea și motricitatea."
+      ],
+      "facts": [
+        {
+          "label": "Ce aduc",
+          "value": "Haine sport, adidași sau balerini, o sticlă cu apă"
+        }
+      ],
+      "dances": [
+        "Cha-cha",
+        "Jive",
+        "Samba",
+        "Vals lent",
+        "Vals vienez",
+        "Hora",
+        "Sârba",
+        "Ghimpele"
+      ]
+    },
+    {
+      "slug": "dansul-mirilor",
+      "title": "Dansul mirilor",
+      "short": "Primul vostru dans, exact cum vi-l imaginați.",
+      "audience": "Miri, nași și domnișoare de onoare",
+      "body": [
+        "Vă ajutăm să alegeți melodia, de la piese clasice la cele din trend, și facem coregrafia după cum vă doriți.",
+        "Scurtăm melodia sau facem un mix din mai multe piese. La repetiții aveți crinoline de mai multe mărimi și voaluri de diferite lungimi, ca să exersați cât mai aproape de ziua nunții.",
+        "La finalul fiecărei ședințe primiți filmarea antrenamentului."
+      ],
+      "facts": [
+        {
+          "label": "Bonus",
+          "value": "20% reducere la orice spectacol din secțiunea Evenimente"
+        },
+        {
+          "label": "Pachete",
+          "value": "Între 4 și 10 ședințe, vezi Tarife"
+        }
+      ]
+    },
+    {
+      "slug": "evenimente",
+      "title": "Evenimente",
+      "short": "Spectacole de dans pentru petrecerea ta.",
+      "audience": "Nunți, botezuri, aniversări, corporate și team-building",
+      "body": [
+        "Aducem un moment artistic plus o parte interactivă în care invitații dansează cu noi.",
+        "Putem crea și un spectacol personalizat. Prețul depinde de durată și de numărul de dansatori."
+      ],
+      "dances": [
+        "Latino",
+        "Rock and roll",
+        "Standard",
+        "Anii '20",
+        "Cabaret",
+        "Country",
+        "Disco",
+        "Populară"
+      ]
+    },
+    {
+      "slug": "pilates",
+      "title": "Pilates Mat / Circuit Training",
+      "short": "Spate sănătos, abdomen puternic.",
+      "audience": "Recomandat celor care stau mult pe scaun sau au o postură deficitară",
+      "body": [
+        "Exerciții pe saltea, în circuite pentru anumite grupe musculare sau pentru tot corpul.",
+        "Ajută coloana, întărește abdomenul și spatele, tonifiază picioarele și brațele și îmbunătățește respirația."
+      ],
+      "facts": [
+        {
+          "label": "Durată",
+          "value": "50 de minute"
+        },
+        {
+          "label": "Grupă",
+          "value": "Între 4 și 10 persoane"
+        },
+        {
+          "label": "Ce aduci",
+          "value": "Un prosop"
+        }
+      ]
+    },
+    {
+      "slug": "zumba",
+      "title": "Zumba",
+      "short": "Fitness pe ritmuri latino.",
+      "audience": "Toate nivelurile, fără experiență necesară",
+      "body": [
+        "Un antrenament de grup pe muzică latino și internațională, cu pași ușor de urmărit.",
+        "Arzi calorii, crești rezistența și pleci acasă cu mai multă energie decât ai venit."
+      ]
+    },
+    {
+      "slug": "gimnastica",
+      "title": "Gimnastică pentru copii și adulți",
+      "short": "Baza oricărui sport.",
+      "audience": "Copii și adulți",
+      "body": [
+        "Gimnastica dezvoltă viteza, rezistența, forța, echilibrul, îndemânarea și mobilitatea.",
+        "Pentru copii, e fundația unei dezvoltări fizice armonioase și a oricărui alt sport."
+      ]
+    },
+    {
+      "slug": "shuffle",
+      "title": "Shuffle dance",
+      "short": "Printre primele cursuri de Shuffle din România.",
+      "audience": "Copii și adulți, de la începători la avansați",
+      "body": [
+        "Shuffle-ul a pornit în anii '80 pe muzică electronică: pași de picioare repetați, pe accentul ritmului.",
+        "Avem grupe de adulți la nivel începător, intermediar și avansat, plus Shuffle în grupa de copii."
+      ]
+    },
+    {
+      "slug": "commercial-dance",
+      "title": "Commercial dance & Hip Hop",
+      "short": "Coregrafii ca în videoclipuri.",
+      "audience": "Grupa de Hip Hop: 13+ ani, începători",
+      "body": [
+        "Stilul din concerte, videoclipuri și filme, cu influențe din hip hop, jazz, locking, popping, breaking și krump.",
+        "Dansăm pe piese cunoscute și înveți coregrafii pe care le poți folosi apoi oriunde."
+      ]
+    }
+  ],
+  "priceGroups": [
+    {
+      "title": "Adulți, cursuri de grup",
+      "items": [
+        {
+          "id": "ad-lunar",
+          "name": "Abonament lunar",
+          "detail": "8 ședințe",
+          "price": 350,
+          "payable": true
+        },
+        {
+          "id": "ad-12",
+          "name": "Abonament 12 ședințe",
+          "detail": "pe lună",
+          "price": 450,
+          "payable": true
+        },
+        {
+          "id": "ad-student",
+          "name": "Elevi / studenți",
+          "detail": "8 ședințe",
+          "price": 280,
+          "payable": true
+        },
+        {
+          "id": "ad-cuplu",
+          "name": "Abonament cuplu",
+          "detail": "8 ședințe fiecare",
+          "price": 550,
+          "payable": true
+        },
+        {
+          "id": "ad-part",
+          "name": "Part time",
+          "detail": "4 ședințe",
+          "price": 200,
+          "payable": true
+        },
+        {
+          "id": "ad-parinte",
+          "name": "Părinte + copil",
+          "detail": "8 ședințe",
+          "price": 300,
+          "payable": true
+        },
+        {
+          "id": "ad-sedinta",
+          "name": "Plata la ședință",
+          "detail": "o oră",
+          "price": 80,
+          "payable": true
+        }
+      ],
+      "notes": [
+        "Abonamentul lunar e valabil 4 săptămâni.",
+        "Ședințele pierdute nu se returnează, dar le poți recupera în altă grupă.",
+        "Abonamentul Gold îți dă acces nelimitat la orice grupă, timp de o lună."
+      ]
+    },
+    {
+      "title": "Copii, cursuri de grup",
+      "items": [
+        {
+          "id": "co-lunar",
+          "name": "Abonament lunar",
+          "detail": "8 ședințe",
+          "price": 300,
+          "payable": true
+        },
+        {
+          "id": "co-frati",
+          "name": "Abonament frați",
+          "detail": "8 ședințe fiecare",
+          "price": 400,
+          "payable": true
+        },
+        {
+          "id": "co-gim",
+          "name": "Gimnastică / balet",
+          "detail": "4 ședințe",
+          "price": 350,
+          "payable": true
+        },
+        {
+          "id": "co-sedinta",
+          "name": "Plata la ședință",
+          "detail": "o oră",
+          "price": 70,
+          "payable": true
+        }
+      ],
+      "notes": [
+        "Ședințele pierdute se pot reprograma."
+      ]
+    },
+    {
+      "title": "Lecții private și dansul mirilor",
+      "items": [
+        {
+          "id": "pr-4",
+          "name": "Pachet 4 ședințe",
+          "price": 800,
+          "payable": true
+        },
+        {
+          "id": "pr-5",
+          "name": "Pachet 5 ședințe",
+          "price": 900,
+          "payable": true
+        },
+        {
+          "id": "pr-6",
+          "name": "Pachet 6 ședințe",
+          "price": 1100,
+          "payable": true
+        },
+        {
+          "id": "pr-7",
+          "name": "Pachet 7 ședințe",
+          "price": 1200,
+          "payable": true
+        },
+        {
+          "id": "pr-8",
+          "name": "Pachet 8 ședințe",
+          "price": 1300,
+          "payable": true
+        },
+        {
+          "id": "pr-9",
+          "name": "Pachet 9 ședințe",
+          "price": 1400,
+          "payable": true
+        },
+        {
+          "id": "pr-10",
+          "name": "Pachet 10 ședințe",
+          "price": 1500,
+          "payable": true
+        },
+        {
+          "id": "pr-1",
+          "name": "O ședință",
+          "price": 350,
+          "payable": true
+        },
+        {
+          "id": "pr-rest",
+          "name": "Însoțire la restaurant",
+          "price": 400
+        }
+      ],
+      "notes": [
+        "Alegi orice pachet, în funcție de disponibilitate.",
+        "Cavalerii și domnișoarele de onoare plătesc 10 lei de persoană și primesc o ședință gratuită la orice pachet.",
+        "Ședințele se anulează sau se reprogramează telefonic cu cel puțin 24 de ore înainte."
+      ]
+    }
+  ],
+  "team": [
+    {
+      "name": "Mădălina Roza",
+      "role": "Instructor de dans",
+      "bio": "A început cu gimnastica artistică, a trecut prin gimnastică aerobică și dans modern, apoi a ajuns la dansul sportiv, care i-a devenit meserie. Are două titluri de campioană națională și un titlu de vicecampioană la Campionatul Național pe formații."
+    },
+    {
+      "name": "Dante Roza",
+      "role": "Instructor de dans",
+      "bio": "Economist de formație. A descoperit dansul în liceu, într-un ansamblu de dansuri populare care a reprezentat școala și România la concursuri internaționale. A continuat cu dansul sportiv, la Constanța și apoi la București, și a devenit campion național la Campionatul Național pe Clase din 2008."
+    }
+  ]
+}

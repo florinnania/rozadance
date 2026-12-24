@@ -1,0 +1,13 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "rozadance",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": { "directory": ".open-next/assets", "binding": "ASSETS" },
+  // Repo-ul în care salvează /admin. Secretele (ADMIN_PASSWORD, GITHUB_TOKEN) se setează cu `wrangler secret put`.
+  "vars": { "GITHUB_REPO": "florinnania/rozadance", "GITHUB_BRANCH": "main" },
+  // Păstrează variabilele setate din dashboard la fiecare deploy.
+  "keep_vars": true,
+  "observability": { "enabled": true }
+}

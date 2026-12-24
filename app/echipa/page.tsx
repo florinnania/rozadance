@@ -1,13 +1,13 @@
 import type { Metadata } from "next";
 import { about, team } from "@/content/site";
 
-export const metadata: Metadata = { title: "Despre noi" };
+export const metadata: Metadata = { title: "Echipa" };
 
-export default function Despre() {
+export default function Echipa() {
   return (
     <>
       <section className="page-head wrap">
-        <p className="eyebrow">Despre noi</p>
+        <p className="eyebrow">Echipa</p>
         <h1 className="h1">O școală de <em>familie</em></h1>
         <p className="lead">{about.story}</p>
       </section>

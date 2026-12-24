@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { nav } from "@/content/site";
+import logo from "@/content/logo.png";
 
 export default function Header() {
   const [open, setOpen] = useState(false);
@@ -15,7 +16,7 @@ export default function Header() {
       <div className="wrap">
         <div className="header-in">
           <Link href="/" className="logo" aria-label="Roza Dance, acasă">
-            Roza <span>Dance</span>
+            <img src={logo.src} width={logo.width} height={logo.height} alt="Roza Dance" />
           </Link>
           <nav className="nav" aria-label="Meniu principal">
             {nav.map((n) => (
