@@ -14,7 +14,6 @@ const nextConfig: NextConfig = isStatic ? staticConfig : {
   // Păstrează linkurile vechi de pe rozadance.ro (contează pentru Google).
   async redirects() {
     const old: [string, string][] = [
-      ["/despre-noi", "/echipa"],
       ["/dansuri/dansuri-de-societate-4", "/cursuri/dansuri-de-societate"],
       ["/dansuri/grupe-de-latino-3", "/cursuri/latino"],
       ["/dansuri/grupe-de-dansuri-populare-2", "/cursuri/dansuri-populare"],

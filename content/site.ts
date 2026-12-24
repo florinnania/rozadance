@@ -31,7 +31,7 @@ export const nav = [
   { href: "/cursuri", label: "Cursuri" },
   { href: "/program", label: "Program" },
   { href: "/tarife", label: "Tarife" },
-  { href: "/echipa", label: "Echipa" },
+  { href: "/despre-noi", label: "Despre noi" },
   { href: "/blog", label: "Blog" },
   { href: "/contact", label: "Contact" },
 ];
@@ -77,12 +77,46 @@ export const shows = {
   note: "Reducere de 20% la orice spectacol dacă alegi și un pachet pentru dansul mirilor.",
 };
 
-export const about = {
-  story:
-    "Roza Dance este o afacere de familie. Mădălina și Dante au început să lucreze împreună în octombrie 2017, iar din parteneriatul lor a crescut școala.",
-  mission:
-    "Vrem să răspundem nevoilor oamenilor de azi, ale familiilor și ale persoanelor cu nevoi speciale prin mișcare, ritm și distracție. Minte sănătoasă în corp sănătos.",
+export const about = [
+  "Acum nouă ani am pășit, cu inocența specifică vârstei, pe același ring de dans. Mădălina, dansatoare veterană, Dante, la început de drum. În octombrie 2017, pe malul mării, am spus câte un „DA” hotărât unui parteneriat dominat de dragoste, înțelegere, ambiție și dorința de a crește împreună. Pasiunea pentru dans ne-a adus laolaltă și ne-a ghidat în viață, ca un prieten vechi. Astfel, ca o extensie naturală a tot ce iubim, a apărut școala de dans Roza Dance, un business de familie, susținut de oameni cu valori puternice.",
+  "Școala noastră își propune să răspundă nevoilor omului modern, ale familiilor, ale oamenilor speciali: mișcare multă, ritm ce clocotește pe sub piele, râsete cu gura până la urechi, în cuvinte clasice, „o minte sănătoasă într-un corp sănătos”.",
+];
+
+const placeId = "ChIJT1zgZ9T4sUAR46vrJF5WDP8"; // fișa Google „Roza Dance - Cursuri dans”
+
+export const google = {
+  rating: "5,0", // nota de pe Google, decembrie 2026
+  reviewsUrl: `https://www.google.com/maps/place/?q=place_id:${placeId}`,
+  writeUrl: `https://search.google.com/local/writereview?placeid=${placeId}`,
 };
+
+// Recomandări preluate cuvânt cu cuvânt de pe site-ul vechi (rozadance.ro/despre-noi).
+export const testimonials = [
+  {
+    name: "Szabolcs Szakacs",
+    text: "Dragilor, mergeti pe mana Madalinei... Fata e o zapacita scumpa, plina de energie pozitiva si cu o creativitate coplesitoare. Ne-am distrat maxim, am invatat sa dansam... si chiar ne-a placut (mare lucru sa zic asta). Recomand cu mare drag! Ca idee, noi am mers pe mana ei cu dansul mirilor, pe melodia \"Don't stop me now\" (Queen). Imaginati-va putin cat de mult ne-am distrat :) Recomand s-o puneti la incercare, s-o provocati cu ceva mai neobisnuit. Rezultatul o sa va surprinda cu siguranta!",
+  },
+  {
+    name: "Alina Virlan",
+    text: "Oameni minunați cu o inima mare - înainte de profesor mai întâi prieten! Mulțumim pentru dansul mirilor pe care l-am învățat de la Mădălina și pentru toate ponturile pentru a avea un dans de succes! Sunteți minunați!",
+  },
+  {
+    name: "Cristina Florenta Emin",
+    text: "Atata energie pozitiva emanata de o singura persoana rar mai gasesti ! Multumim din suflet Madalina pentru coregrafia de la dansul mirilor si cu mare drag am repeta experienta !",
+  },
+  {
+    name: "Corina Maria",
+    text: "Oameni cu suflet frumos alaturi de care am invatat un dans admirat de toata lumea. Recomand din toata inima! Cei mai simpatici!",
+  },
+  {
+    name: "Beatrix Ilya",
+    text: "Madalina a creat pentru noi o coregrafie complexa ( asa cum ne-am dorit) si, cu rabdare si entuziasm, ne- a ajutat sa o invatam astfel incat dansul mirilor sa nu fie un stres, ci o placere pentru noi. Multumim si recomandam cu drag cursurile ei de dans!",
+  },
+  {
+    name: "Chimigeru Alsacia Alexandra",
+    text: "Madalina a reusit sa realizeze dansul mirilor, sa ne certe sa il invatam si sa iasa perfect in doar 5 sedinte, cu 8 zile inaintea evenimentului si cu asta consider ca spun tot....ce o poate recomanda mai mult de atat?:))) Energica este putin spus!! Zambitoare si talentata, este cu siguranta o placere sa o ai in preajma. Mult succes va doresc fiindca il meritati din plin.",
+  },
+];
 
 export const posts = [
   {

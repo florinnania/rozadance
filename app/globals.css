@@ -160,6 +160,11 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .why { display: grid; gap: 12px; }
 .why h3 { font-family: var(--display); font-size: 26px; font-weight: 500; }
 
+/* Recomandări */
+.quotes { columns: 300px 3; column-gap: 16px; }
+.quotes figure { break-inside: avoid; margin-bottom: 16px; }
+.quotes figcaption { margin-top: 16px; font-weight: 600; color: #ff8a9b; }
+
 /* Program */
 .day { display: grid; grid-template-columns: 140px 1fr; gap: 20px; padding-block: 26px; border-top: 1px solid var(--line); }
 .day h3 { font-family: var(--display); font-size: 30px; font-weight: 500; }
