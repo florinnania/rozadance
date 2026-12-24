@@ -1,12 +1,16 @@
+import { createHash } from "node:crypto";
 import type { Content } from "./content";
 
-// Salvările din /admin sunt commituri în repo; commitul pornește republicarea (.github/workflows/cloudflare.yml).
+// Salvările din /admin sunt commituri în repo; commitul pornește republicarea în Cloudflare.
 
 const FILE = "content/data.json";
-const WORKFLOW = "cloudflare.yml";
 const branch = () => process.env.GITHUB_BRANCH ?? "main";
 
 export class ConflictError extends Error {}
+
+/** Amprenta conținutului, independentă de formatarea fișierului. */
+export const contentVersion = (content: Content) =>
+  createHash("sha256").update(JSON.stringify(content)).digest("hex");
 
 async function github(path: string, init?: RequestInit): Promise<Response> {
   const base = process.env.GITHUB_API_URL ?? "https://api.github.com";
@@ -33,7 +37,7 @@ export async function readContent(): Promise<{ content: Content; sha: string }> 
 }
 
 /** `sha` e versiunea pe care a pornit editarea: dacă fișierul s-a schimbat între timp, GitHub răspunde 409. */
-export async function saveContent(content: Content, sha: string): Promise<{ sha: string; commit: string }> {
+export async function saveContent(content: Content, sha: string): Promise<{ sha: string }> {
   const res = await github(`/contents/${FILE}`, {
     method: "PUT",
     body: JSON.stringify({
@@ -43,19 +47,6 @@ export async function saveContent(content: Content, sha: string): Promise<{ sha:
       branch: branch(),
     }),
   });
-  const data = (await res.json()) as { content: { sha: string }; commit: { sha: string } };
-  return { sha: data.content.sha, commit: data.commit.sha };
-}
-
-export type PublishState = "none" | "pending" | "ok" | "failed";
-
-/** Starea republicării pentru un commit sau, fără commit, pentru ultima republicare. */
-export async function publishState(commit?: string): Promise<PublishState> {
-  const query = new URLSearchParams({ branch: branch(), per_page: "1", ...(commit ? { head_sha: commit } : {}) });
-  const res = await github(`/actions/workflows/${WORKFLOW}/runs?${query}`);
-  const run = ((await res.json()) as { workflow_runs: { status: string; conclusion: string | null }[] })
-    .workflow_runs[0];
-  if (!run) return commit ? "pending" : "none";
-  if (run.status !== "completed") return "pending";
-  return run.conclusion === "success" ? "ok" : "failed";
+  const data = (await res.json()) as { content: { sha: string } };
+  return { sha: data.content.sha };
 }

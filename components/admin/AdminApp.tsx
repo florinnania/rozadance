@@ -15,7 +15,7 @@ type Publish = "none" | "pending" | "ok" | "failed" | "unknown";
 const PUBLISH_TEXT: Record<Exclude<Publish, "none">, string> = {
   pending: "Salvat. Site-ul se actualizează, durează câteva minute…",
   ok: "Site-ul e la zi.",
-  failed: "Ultima salvare NU a ajuns pe site: publicarea a eșuat. Mai salvează o dată sau anunță persoana care se ocupă de site.",
+  failed: "Ultima salvare NU a ajuns încă pe site, deși au trecut 10 minute. Anunță persoana care se ocupă de site.",
   unknown: "Nu am putut verifica dacă site-ul s-a actualizat.",
 };
 const MAX_CHECKS = 60; // la 10 secunde, deci 10 minute
@@ -46,12 +46,12 @@ export default function AdminApp() {
   const [tab, setTab] = useState("orar");
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
-  const [publish, setPublish] = useState<{ state: Publish; commit?: string }>({ state: "none" });
+  const [publish, setPublish] = useState<{ state: Publish; version?: string }>({ state: "none" });
 
   const dirty = draft !== saved;
 
   const load = useCallback(async () => {
-    const { status, data } = await api<{ content: Content; sha: string }>("content");
+    const { status, data } = await api<{ content: Content; sha: string; version: string }>("content");
     if (status === 401) return setView("login");
     if (status !== 200) {
       setError(data.error ?? "Ceva n-a mers.");
@@ -62,8 +62,9 @@ export default function AdminApp() {
     setSha(data.sha);
     setVersion((v) => v + 1);
     setView("editor");
-    const last = await api<{ state: Publish }>("status");
-    setPublish({ state: last.status === 200 ? last.data.state : "unknown" });
+    const live = await api<{ version: string }>("status");
+    if (live.status !== 200) setPublish({ state: "unknown" });
+    else setPublish({ state: live.data.version === data.version ? "ok" : "pending", version: data.version });
   }, []);
 
   useEffect(() => void load(), [load]);
@@ -75,14 +76,14 @@ export default function AdminApp() {
     return () => window.removeEventListener("beforeunload", warn);
   }, [dirty]);
 
-  // Urmărește republicarea până se termină.
+  // Întreabă site-ul publicat ce versiune are, până ajunge la cea salvată.
   useEffect(() => {
     if (publish.state !== "pending") return;
     let checks = 0;
     const timer = setInterval(async () => {
-      const { status, data } = await api<{ state: Publish }>(`status${publish.commit ? `?commit=${publish.commit}` : ""}`);
-      if (status === 200 && data.state !== "pending") setPublish({ state: data.state });
-      else if (++checks >= MAX_CHECKS) setPublish({ state: "unknown" });
+      const { status, data } = await api<{ version: string }>("status");
+      if (status === 200 && data.version === publish.version) setPublish({ state: "ok" });
+      else if (++checks >= MAX_CHECKS) setPublish({ state: status === 200 ? "failed" : "unknown" });
     }, 10_000);
     return () => clearInterval(timer);
   }, [publish]);
@@ -106,7 +107,7 @@ export default function AdminApp() {
     if (prices.length && !window.confirm(`Se schimbă prețurile, inclusiv la plata online:\n\n${prices.join("\n")}\n\nSalvezi?`)) return;
     setBusy(true);
     setError("");
-    const { status, data } = await api<{ content: Content; sha: string; commit: string }>("content", {
+    const { status, data } = await api<{ content: Content; sha: string; version: string }>("content", {
       method: "PUT",
       body: JSON.stringify({ content: draft, sha }),
     });
@@ -120,7 +121,7 @@ export default function AdminApp() {
     setDraft(data.content);
     setSha(data.sha);
     setVersion((v) => v + 1);
-    setPublish({ state: "pending", commit: data.commit });
+    setPublish({ state: "pending", version: data.version });
   }
 
   async function logout() {

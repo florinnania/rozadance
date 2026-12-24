@@ -2,6 +2,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { ContentError, parseContent } from "../lib/content.ts";
+import { contentVersion } from "../lib/github.ts";
 import { checkPassword, createSession, SESSION_SECONDS, validSession } from "../lib/admin-auth.ts";
 
 const load = () => JSON.parse(readFileSync(new URL("../content/data.json", import.meta.url), "utf8"));
@@ -9,6 +10,13 @@ const plain = (v) => JSON.parse(JSON.stringify(v));
 
 test("conținutul din repo e valid și rămâne neschimbat", () => {
   assert.deepEqual(plain(parseContent(load())), load());
+});
+
+test("versiunea nu depinde de formatare, dar se schimbă odată cu datele", () => {
+  const c = load();
+  assert.equal(contentVersion(parseContent(c)), contentVersion(c));
+  c.priceGroups[0].items[0].price += 1;
+  assert.notEqual(contentVersion(c), contentVersion(load()));
 });
 
 test("un curs nou primește adresă unică, fără să o ia pe a altuia", () => {
