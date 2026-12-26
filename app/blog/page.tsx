@@ -2,7 +2,11 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { posts } from "@/content/site";
 
-export const metadata: Metadata = { title: "Blog" };
+export const metadata: Metadata = {
+  title: "Blog",
+  description:
+    "Sfaturi de la instructorii Roza Dance despre dansul mirilor, alegerea rochiei și primii pași pe ringul de dans.",
+};
 
 const fmt = (d: string) => new Date(d).toLocaleDateString("ro-RO", { day: "numeric", month: "long", year: "numeric" });
 

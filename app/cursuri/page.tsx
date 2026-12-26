@@ -2,7 +2,11 @@ import type { Metadata } from "next";
 import CourseCard from "@/components/CourseCard";
 import { courses } from "@/content/site";
 
-export const metadata: Metadata = { title: "Cursuri" };
+export const metadata: Metadata = {
+  title: "Cursuri",
+  description:
+    "Cursuri de dans în București pentru copii și adulți: dansuri populare, latino, societate, shuffle, hip hop, zumba, pilates și gimnastică, în grupă sau individual.",
+};
 
 export default function Cursuri() {
   return (

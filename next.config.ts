@@ -11,6 +11,14 @@ const staticConfig: NextConfig = {
 };
 
 const nextConfig: NextConfig = isStatic ? staticConfig : {
+  // Adresa workers.dev e doar pentru teste: Google trebuie să indexeze numai rozadance.ro.
+  async headers() {
+    return [{
+      source: "/:path*",
+      has: [{ type: "host", value: ".*\\.workers\\.dev" }],
+      headers: [{ key: "X-Robots-Tag", value: "noindex" }],
+    }];
+  },
   // Păstrează linkurile vechi de pe rozadance.ro (contează pentru Google).
   async redirects() {
     const old: [string, string][] = [

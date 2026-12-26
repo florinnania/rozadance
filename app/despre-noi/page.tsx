@@ -1,7 +1,11 @@
 import type { Metadata } from "next";
 import { about, google, reviews, team } from "@/content/site";
 
-export const metadata: Metadata = { title: "Despre noi" };
+export const metadata: Metadata = {
+  title: "Despre noi",
+  description:
+    "Povestea Roza Dance, școală de dans de familie din București. Cunoaște echipa de instructori și citește ce spun cursanții despre noi.",
+};
 
 export default function DespreNoi() {
   return (

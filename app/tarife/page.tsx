@@ -1,12 +1,19 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import JsonLd from "@/components/JsonLd";
 import { priceGroups, shows } from "@/content/site";
+import { pricesLd } from "@/lib/seo";
 
-export const metadata: Metadata = { title: "Tarife" };
+export const metadata: Metadata = {
+  title: "Tarife",
+  description:
+    "Prețuri la Roza Dance: abonamente pentru adulți și copii, plata la ședință, lecții private, pachete pentru dansul mirilor și spectacole la evenimente.",
+};
 
 export default function Tarife() {
   return (
     <>
+      <JsonLd data={pricesLd} />
       <section className="page-head wrap">
         <p className="eyebrow">Tarife</p>
         <h1 className="h1">Prețuri <em>clare</em></h1>

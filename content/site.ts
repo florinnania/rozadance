@@ -7,6 +7,9 @@ import type { Content } from "@/lib/content";
 export type { Course } from "@/lib/content";
 export const { schedule, courses, priceGroups, team, reviews } = data as Content;
 
+// Adresa oficială, folosită în canonical, sitemap și datele structurate.
+export const siteUrl = "https://rozadance.ro";
+
 export const site = {
   name: "Roza Dance",
   tagline: "Școală de dans în Ștefan cel Mare, București",

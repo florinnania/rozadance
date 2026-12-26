@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import JsonLd from "@/components/JsonLd";
 import { posts } from "@/content/site";
+import { breadcrumbLd, postLd } from "@/lib/seo";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -22,6 +24,8 @@ export default async function Post({ params }: Props) {
 
   return (
     <article>
+      <JsonLd data={postLd(p)} />
+      <JsonLd data={breadcrumbLd([{ name: "Blog", path: "/blog" }, { name: p.title, path: `/blog/${slug}` }])} />
       <section className="page-head wrap">
         <Link href="/blog" className="eyebrow">← Blog</Link>
         <h1 className="h1" style={{ fontSize: "clamp(40px, 7vw, 80px)" }}>{p.title}</h1>

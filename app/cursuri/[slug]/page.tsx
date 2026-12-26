@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import JsonLd from "@/components/JsonLd";
 import { courses, schedule } from "@/content/site";
+import { breadcrumbLd, courseDescription, courseLd } from "@/lib/seo";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -12,7 +14,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const c = courses.find((x) => x.slug === slug);
-  return c ? { title: c.title, description: c.short } : {};
+  return c ? { title: c.title, description: courseDescription(c) } : {};
 }
 
 export default async function CoursePage({ params }: Props) {
@@ -26,6 +28,8 @@ export default async function CoursePage({ params }: Props) {
 
   return (
     <>
+      <JsonLd data={courseLd(course)} />
+      <JsonLd data={breadcrumbLd([{ name: "Cursuri", path: "/cursuri" }, { name: course.title, path: `/cursuri/${slug}` }])} />
       <section className="page-head wrap">
         <Link href="/cursuri" className="eyebrow">← Cursuri</Link>
         <h1 className="h1">{course.title}</h1>

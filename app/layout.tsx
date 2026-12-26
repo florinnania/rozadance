@@ -2,40 +2,31 @@ import type { Metadata, Viewport } from "next";
 import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
-import { site } from "@/content/site";
+import JsonLd from "@/components/JsonLd";
+import { site, siteUrl } from "@/content/site";
+import { businessLd } from "@/lib/seo";
 import "./globals.css";
 
+// Copia de pe GitHub Pages nu se indexează; cea de pe workers.dev primește „noindex” din next.config.ts.
+const isDemo = process.env.NEXT_PUBLIC_STATIC_DEMO === "1";
+
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.SITE_URL ?? "https://rozadance.ro"),
+  metadataBase: new URL(siteUrl),
   title: { default: "Roza Dance | Școală de dans în București", template: "%s | Roza Dance" },
   description:
     "Cursuri de dans pentru copii și adulți în Ștefan cel Mare: populare, latino, dansuri de societate, shuffle, zumba, pilates și dansul mirilor.",
   openGraph: { locale: "ro_RO", siteName: "Roza Dance", type: "website" },
+  twitter: { card: "summary_large_image" },
+  ...(isDemo ? { robots: { index: false } } : { alternates: { canonical: "./" } }),
 };
 
 export const viewport: Viewport = { themeColor: "#f7f2ec" };
-
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@type": "DanceSchool",
-  name: site.name,
-  telephone: "+40729068455",
-  email: site.email,
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: "Strada Barbu Văcărescu nr. 11",
-    addressLocality: "București",
-    addressRegion: "Sector 2",
-    addressCountry: "RO",
-  },
-  sameAs: site.social.map((s) => s.href),
-};
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="ro">
       <body>
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+        <JsonLd data={businessLd} />
         <Header />
         <main>{children}</main>
         <Footer />

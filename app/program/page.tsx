@@ -2,7 +2,11 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { schedule } from "@/content/site";
 
-export const metadata: Metadata = { title: "Program" };
+export const metadata: Metadata = {
+  title: "Program",
+  description:
+    "Orarul săptămânal al cursurilor Roza Dance: zile, ore și niveluri pentru fiecare grupă de copii și adulți. Sala e lângă metroul Ștefan cel Mare, București.",
+};
 
 export default function Program() {
   return (

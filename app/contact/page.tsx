@@ -2,7 +2,11 @@ import type { Metadata } from "next";
 import ContactForm from "@/components/ContactForm";
 import { site } from "@/content/site";
 
-export const metadata: Metadata = { title: "Contact" };
+export const metadata: Metadata = {
+  title: "Contact",
+  description:
+    "Rezervă ora de probă la Roza Dance: telefon 0729 068 455, Strada Barbu Văcărescu nr. 11, Sector 2, la 2 minute de metroul Ștefan cel Mare.",
+};
 
 export default function Contact() {
   return (
