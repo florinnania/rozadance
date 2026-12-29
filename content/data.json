@@ -89,6 +89,11 @@
       "day": "Joi",
       "slots": [
         {
+          "time": "08:00–08:50",
+          "title": "Mobility & Stretching",
+          "course": "pilates"
+        },
+        {
           "time": "19:00–20:00",
           "title": "Latino și Societate",
           "level": "Intermediar",
