@@ -465,6 +465,11 @@
           "detail": "2 luni",
           "price": 630,
           "payable": true
+        },
+        {
+          "id": "plata-sedinta-2",
+          "name": "Plata / sedinta",
+          "price": 70
         }
       ],
       "notes": [
