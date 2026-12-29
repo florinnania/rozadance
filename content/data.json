@@ -10,6 +10,17 @@
           "course": "pilates"
         },
         {
+          "time": "17:00–17:50",
+          "title": "Balet copii 3-5 ani",
+          "level": "incepatori",
+          "course": "copii"
+        },
+        {
+          "time": "18:00–18:50",
+          "title": "Dansuri populare copii 6-8 ani",
+          "course": "copii"
+        },
+        {
           "time": "19:00–20:00",
           "title": "Dansuri populare",
           "level": "Începători",
@@ -40,6 +51,16 @@
           "course": "pilates"
         },
         {
+          "time": "17:00–17:50",
+          "title": "Balet copii 3-5 ani",
+          "course": "copii"
+        },
+        {
+          "time": "18:00–18:50",
+          "title": "Copii 8-12",
+          "course": "copii"
+        },
+        {
           "time": "19:00–20:00",
           "title": "Dansuri populare",
           "level": "Avansați",
@@ -64,10 +85,9 @@
           "course": "pilates"
         },
         {
-          "time": "18:00–19:00",
-          "title": "Grupa copii 8–12 ani",
-          "note": "Coregrafii tematice, Shuffle",
-          "course": "copii"
+          "time": "18:00–18:50",
+          "title": "Mat pilates",
+          "course": "pilates"
         },
         {
           "time": "19:00–20:00",
@@ -98,6 +118,10 @@
           "course": "pilates"
         },
         {
+          "time": "18:00–18:50",
+          "title": "Step aerobic"
+        },
+        {
           "time": "19:00–20:00",
           "title": "Bachata",
           "level": "Incepatori",
@@ -115,12 +139,7 @@
     },
     {
       "day": "Vineri",
-      "slots": [
-        {
-          "time": "18:00–19:00",
-          "title": "Step Dance Aerobic"
-        }
-      ]
+      "slots": []
     },
     {
       "day": "Sâmbătă",
