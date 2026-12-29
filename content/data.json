@@ -4,6 +4,11 @@
       "day": "Luni",
       "slots": [
         {
+          "time": "08:00–08:50",
+          "title": "Mat Pilates",
+          "course": "pilates"
+        },
+        {
           "time": "19:00–20:00",
           "title": "Dansuri populare",
           "level": "Începători",
