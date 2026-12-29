@@ -324,41 +324,6 @@
           "payable": true
         },
         {
-          "id": "ad-student",
-          "name": "Elevi / studenți",
-          "detail": "8 ședințe",
-          "price": 280,
-          "payable": true
-        },
-        {
-          "id": "ad-cuplu",
-          "name": "Abonament cuplu",
-          "detail": "8 ședințe fiecare",
-          "price": 550,
-          "payable": true
-        },
-        {
-          "id": "ad-part",
-          "name": "Part time",
-          "detail": "4 ședințe",
-          "price": 200,
-          "payable": true
-        },
-        {
-          "id": "ad-parinte",
-          "name": "Părinte + copil",
-          "detail": "8 ședințe",
-          "price": 300,
-          "payable": true
-        },
-        {
-          "id": "ad-sedinta",
-          "name": "Plata la ședință",
-          "detail": "o oră",
-          "price": 80,
-          "payable": true
-        },
-        {
           "id": "abonament-12-sedinte",
           "name": "Abonament 12 sedinte",
           "detail": "3 luni",
@@ -385,12 +350,38 @@
           "detail": "12 luni",
           "price": 1920,
           "payable": true
+        },
+        {
+          "id": "abonament-student-4-sedinte",
+          "name": "Abonament student 4 sedinte",
+          "detail": "lunar",
+          "price": 190,
+          "payable": true
+        },
+        {
+          "id": "abonament-student-8-sedinte",
+          "name": "Abonament student 8 sedinte",
+          "detail": "2 luni",
+          "price": 320,
+          "payable": true
+        },
+        {
+          "id": "abonament-student-12-sedinte",
+          "name": "Abonament student 12 sedinte",
+          "detail": "3 luni",
+          "price": 450,
+          "payable": true
+        },
+        {
+          "id": "abonament-student-24-sedinte",
+          "name": "Abonament student 24 sedinte",
+          "detail": "6 luni",
+          "price": 850,
+          "payable": true
         }
       ],
       "notes": [
-        "Abonamentul lunar e valabil 4 săptămâni.",
-        "Ședințele pierdute nu se returnează, dar le poți recupera în altă grupă.",
-        "Abonamentul Gold îți dă acces nelimitat la orice grupă, timp de o lună."
+        "Ședințele pierdute nu se returnează, dar le poți recupera în altă grupă."
       ]
     },
     {
