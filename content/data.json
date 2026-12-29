@@ -482,55 +482,56 @@
         {
           "id": "pr-4",
           "name": "Pachet 4 ședințe",
-          "price": 800,
+          "price": 900,
           "payable": true
         },
         {
           "id": "pr-5",
           "name": "Pachet 5 ședințe",
-          "price": 900,
+          "price": 1100,
           "payable": true
         },
         {
           "id": "pr-6",
           "name": "Pachet 6 ședințe",
-          "price": 1100,
+          "price": 1300,
           "payable": true
         },
         {
           "id": "pr-7",
           "name": "Pachet 7 ședințe",
-          "price": 1200,
+          "price": 1400,
           "payable": true
         },
         {
           "id": "pr-8",
           "name": "Pachet 8 ședințe",
-          "price": 1300,
+          "price": 1497,
           "payable": true
         },
         {
           "id": "pr-9",
           "name": "Pachet 9 ședințe",
-          "price": 1400,
+          "price": 1600,
           "payable": true
         },
         {
           "id": "pr-10",
           "name": "Pachet 10 ședințe",
-          "price": 1500,
+          "price": 1700,
           "payable": true
         },
         {
           "id": "pr-1",
           "name": "O ședință",
-          "price": 350,
+          "price": 400,
           "payable": true
         },
         {
           "id": "pr-rest",
           "name": "Însoțire la restaurant",
-          "price": 400
+          "price": 500,
+          "payable": true
         }
       ],
       "notes": [
