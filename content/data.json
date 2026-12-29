@@ -56,6 +56,11 @@
       "day": "Miercuri",
       "slots": [
         {
+          "time": "08:00–08:50",
+          "title": "Mat Pilates",
+          "course": "pilates"
+        },
+        {
           "time": "18:00–19:00",
           "title": "Grupa copii 8–12 ani",
           "note": "Coregrafii tematice, Shuffle",
