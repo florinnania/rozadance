@@ -99,16 +99,17 @@
         },
         {
           "time": "19:00–20:00",
-          "title": "Latino și Societate",
-          "level": "Intermediar",
-          "note": "Rock and roll, samba, tango argentinian, vals",
-          "course": "latino"
+          "title": "Bachata",
+          "level": "Incepatori",
+          "note": "Bachata",
+          "course": "salsa-bachata"
         },
         {
           "time": "20:00–21:00",
-          "title": "Dansuri populare",
+          "title": "Salsa",
           "level": "Începători",
-          "course": "dansuri-populare"
+          "note": "Salsa",
+          "course": "salsa-bachata"
         }
       ]
     },
