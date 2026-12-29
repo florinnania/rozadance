@@ -415,30 +415,50 @@
       "items": [
         {
           "id": "co-lunar",
-          "name": "Abonament lunar",
-          "detail": "8 ședințe",
-          "price": 300,
+          "name": "Abonament 4 sedinte",
+          "detail": "lunar",
+          "price": 200,
           "payable": true
         },
         {
-          "id": "co-frati",
-          "name": "Abonament frați",
-          "detail": "8 ședințe fiecare",
-          "price": 400,
-          "payable": true
-        },
-        {
-          "id": "co-gim",
-          "name": "Gimnastică / balet",
-          "detail": "4 ședințe",
+          "id": "abonament-8-sedinte",
+          "name": "Abonament 8 sedinte",
+          "detail": "2 luni",
           "price": 350,
           "payable": true
         },
         {
-          "id": "co-sedinta",
-          "name": "Plata la ședință",
-          "detail": "o oră",
-          "price": 70,
+          "id": "abonament-12-sedinte-2",
+          "name": "Abonament 12 sedinte",
+          "detail": "3 luni",
+          "price": 500,
+          "payable": true
+        },
+        {
+          "id": "abonament-24-sedinte-2",
+          "name": "Abonament 24 sedinte",
+          "detail": "6 luni",
+          "price": 950
+        },
+        {
+          "id": "abonament-48-sedinte",
+          "name": "Abonament 48 sedinte",
+          "detail": "12 luni",
+          "price": 1800,
+          "payable": true
+        },
+        {
+          "id": "abonament-frati-4-sedinte",
+          "name": "Abonament frati 4 sedinte",
+          "detail": "lunar",
+          "price": 330,
+          "payable": true
+        },
+        {
+          "id": "abonament-frati-8-sedinte",
+          "name": "Abonament frati 8 sedinte",
+          "detail": "2 luni",
+          "price": 630,
           "payable": true
         }
       ],
