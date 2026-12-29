@@ -110,11 +110,17 @@
     {
       "slug": "dansuri-de-societate",
       "title": "Dansuri de societate",
-      "short": "Valsul, tangoul și eleganța sălii de bal.",
+      "short": "vals lent, vals vienez, tango, quick-step, slow-fox, tango argentinian",
       "audience": "Copii și adulți",
       "body": [
-        "Dansurile standard te învață ținuta, conducerea în pereche și plăcerea de a te mișca elegant pe muzică.",
-        "Lucrăm atât în grupe, cât și individual, inclusiv pentru dansul mirilor și pentru evenimente."
+        "Vals lent",
+        "Valsul a inceput ca si dans folk in Austria si Bavaria in 1600. La inceputul anului 1800 a fost introdus in Anglia. A fost primul dans unde barbatul tinea femeia aproape de corpul lui.",
+        "Vals Vienez",
+        "Este un dans care isi are originea in Provence, Franta in anul 1559 si este recunoscut ca fiind cel mai vechi dintre dansurile de societate. A fost introdus in Anglia ca si vals german in 1812 si a devenit popular in sec 19 pe muzica lui Josef and Johann strauss.",
+        "Tango",
+        "Tangoul isi are originea in Buenos Aires la sfarsitul anilor 1800. Tangoul de societate este dansat intr-o pozitie mai deschisa decat tangoul argentinian. Tangoul de societate se danseaza mai des in competitii sportive in comparatie cu cel argentinian.",
+        "Tangoul argentinian",
+        "Este dansat atat in pozitie deschisa cat si inchisa, amandoua fiind centrate pe condusul femeii de catre barbat in armonie si pe ritumurile specifice."
       ],
       "dances": [
         "Vals lent",
@@ -126,11 +132,32 @@
     {
       "slug": "latino",
       "title": "Grupe de latino",
-      "short": "Ritm, energie și mult zâmbet.",
+      "short": "salsa, bachata, samba, cha-cha, rumba, jive, charleston, paso-doble, line dancing (country), boogie woogie, west coast swing, polka",
       "audience": "Copii și adulți",
       "body": [
-        "Dansurile latino sunt cel mai rapid drum spre o seară bună: pași de bază simpli, muzică pe care o recunoști și multă libertate.",
-        "Grupa de Latino și Societate (nivel intermediar) combină ambele lumi."
+        "Aceasta sectiune va face cunostinta cu urmatoarele ritmuri latino:",
+        "boogie woogie",
+        "charleston",
+        "west coast swing",
+        "polka",
+        "line dancing- country",
+        "bachata",
+        "salsa",
+        "samba",
+        "cha cha",
+        "rumba",
+        "paso doble",
+        "jive",
+        "Boogie Woogie",
+        "Termenul boogie-woogie este folosit mai ales in Europa; termenul cunoscut in America este cel mai probabil east coast swing.  In 1950 se chema rock’n’roll deci prin urmare termenul boogie-woogie creeaza confuzie. Se poate dansa pe muzica specifica stilului dar de cele mai multe ori este dansata pe cea specifica rock’n’roll. Numaratoarea specifica este „tri-ple step, tri-ple step, step, step”. In anumite parti din europa boogie-woogie este dansat sub forma „social dance”. In altele regiuni din europa este dansat competitional in cadrul world rock’n’roll confederation.",
+        "Charleston",
+        "Acest dans este specific anilor 20'. Este un dans numit dupa orasul Charleston, Carolina de sud. Un dans dinamic cu miscari rapide, costumatii inedite si stralucitoare. Se poate dansa solo, in pereche sau in grup. Este recunoscut foarte usor datorita tinutelor predominate cu franjuri, a bentitelor cu pene si a perlelor.",
+        "West coast swing",
+        "Isi are originile in lindy hop. Este bazat foarte mult pe improvitatie. Cele mai cunoscute figuri sunt: Starter Step, Side Pass, Push Break / Sugar Push, Whip. West coast swing poate fi dansat pe aproape orice melodie scrisa in 4/4 timpi, 60 bmp, 128 bmp sau 180 bmp. Se danseaza peste tot in lume dar tara cu cei mai multi dansatori se afla in America mai exact in California si Texas. In Europa, west coast swing este popular in Franta, Rusia, Londra si Germania.",
+        "Polka",
+        "Polka este localizata la mijlocul anilor 19’ in Bohemia. Numele polka provinde de la \"půlka\" (jumatate) referindu-se la pasii mici din timpul dansului. In 1835 acest dans a fost dansat la serile de dans din Praga. In 1839 a ajuns la Viena iar in 1940 a fost introdus in Paris. Sa raSpandit repede si in Londra iar in 1844 a ajuns si in America.",
+        "Line dancing (country)",
+        "Country este un dans cu pasi care se repeta si se danseaza in grup in una sau mai multe linii ori coloane. Cei care danseaza executa aceleasi miscari in sincron. Este descendentul erei dico din 1970, unii oameni sustin ca isi are radacinile in dansul folk. Este acompaniat de foarte multe melodii populare, inca din anii 1970 incluzand stilurile pop, rock and roll, disco, latin, jazz."
       ],
       "dances": [
         "Salsa",
@@ -150,11 +177,11 @@
     {
       "slug": "dansuri-populare",
       "title": "Dansuri populare",
-      "short": "Peste 30 de dansuri, de la horă la sârbă.",
+      "short": "sarba in doi, batuta moldoveneasca,pamporea, paidusca, dansuri grecesti,geampara, brasoveanca, sarba studentilor, ofitereasca, alunelu, ungurica, ghimpele, floricica, ciuleandra",
       "audience": "Adulți, nivel începător, intermediar și avansat",
       "body": [
         "Grupele de populare sunt pentru cei care vor să se simtă în largul lor la orice nuntă sau petrecere.",
-        "Modulele de populare durează o lună."
+        "Peste 30 de dansuri in portofoliu"
       ],
       "dances": [
         "Hora",
@@ -211,33 +238,9 @@
       ],
       "facts": [
         {
-          "label": "Bonus",
-          "value": "20% reducere la orice spectacol din secțiunea Evenimente"
-        },
-        {
           "label": "Pachete",
           "value": "Între 4 și 10 ședințe, vezi Tarife"
         }
-      ]
-    },
-    {
-      "slug": "evenimente",
-      "title": "Evenimente",
-      "short": "Spectacole de dans pentru petrecerea ta.",
-      "audience": "Nunți, botezuri, aniversări, corporate și team-building",
-      "body": [
-        "Aducem un moment artistic plus o parte interactivă în care invitații dansează cu noi.",
-        "Putem crea și un spectacol personalizat. Prețul depinde de durată și de numărul de dansatori."
-      ],
-      "dances": [
-        "Latino",
-        "Rock and roll",
-        "Standard",
-        "Anii '20",
-        "Cabaret",
-        "Country",
-        "Disco",
-        "Populară"
       ]
     },
     {
@@ -265,16 +268,6 @@
       ]
     },
     {
-      "slug": "zumba",
-      "title": "Zumba",
-      "short": "Fitness pe ritmuri latino.",
-      "audience": "Toate nivelurile, fără experiență necesară",
-      "body": [
-        "Un antrenament de grup pe muzică latino și internațională, cu pași ușor de urmărit.",
-        "Arzi calorii, crești rezistența și pleci acasă cu mai multă energie decât ai venit."
-      ]
-    },
-    {
       "slug": "gimnastica",
       "title": "Gimnastică pentru copii și adulți",
       "short": "Baza oricărui sport.",
@@ -296,12 +289,24 @@
     },
     {
       "slug": "commercial-dance",
-      "title": "Commercial dance & Hip Hop",
+      "title": "Street dance class",
       "short": "Coregrafii ca în videoclipuri.",
-      "audience": "Grupa de Hip Hop: 13+ ani, începători",
+      "audience": "Copii si adulti",
       "body": [
         "Stilul din concerte, videoclipuri și filme, cu influențe din hip hop, jazz, locking, popping, breaking și krump.",
         "Dansăm pe piese cunoscute și înveți coregrafii pe care le poți folosi apoi oriunde."
+      ]
+    },
+    {
+      "slug": "salsa-bachata",
+      "title": "Salsa & Bachata",
+      "short": "e",
+      "audience": "e",
+      "body": [
+        "e"
+      ],
+      "dances": [
+        "e"
       ]
     }
   ],
