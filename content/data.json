@@ -33,6 +33,11 @@
       "day": "Marți",
       "slots": [
         {
+          "time": "08:00–08:50",
+          "title": "Body Sculpt",
+          "course": "pilates"
+        },
+        {
           "time": "19:00–20:00",
           "title": "Dansuri populare",
           "level": "Avansați",
