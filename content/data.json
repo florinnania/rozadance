@@ -404,6 +404,11 @@
           "name": "Abonament anual cupluri",
           "price": 3000,
           "payable": true
+        },
+        {
+          "id": "plata-sedinta",
+          "name": "Plata / sedinta",
+          "price": 80
         }
       ],
       "notes": [
