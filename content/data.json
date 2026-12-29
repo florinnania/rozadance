@@ -378,6 +378,26 @@
           "detail": "6 luni",
           "price": 850,
           "payable": true
+        },
+        {
+          "id": "couples-basic-4-sedinte",
+          "name": "Couples Basic 4 sedinte",
+          "detail": "lunar",
+          "price": 350,
+          "payable": true
+        },
+        {
+          "id": "couples-plus-8-sedinte",
+          "name": "Couples Plus 8 sedinte",
+          "detail": "2 luni",
+          "price": 650,
+          "payable": true
+        },
+        {
+          "id": "couples-premium-12-sedinte",
+          "name": "Couples Premium 12 sedinte",
+          "detail": "3 luni",
+          "price": 900
         }
       ],
       "notes": [
