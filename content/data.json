@@ -311,16 +311,16 @@
       "items": [
         {
           "id": "ad-lunar",
-          "name": "Abonament 4 sed",
+          "name": "Abonament 4 sedinte",
           "detail": "Lunar",
           "price": 220,
           "payable": true
         },
         {
           "id": "ad-12",
-          "name": "Abonament 8 sed",
+          "name": "Abonament 8 sedinte",
           "detail": "2 luni",
-          "price": 398,
+          "price": 400,
           "payable": true
         },
         {
@@ -356,6 +356,34 @@
           "name": "Plata la ședință",
           "detail": "o oră",
           "price": 80,
+          "payable": true
+        },
+        {
+          "id": "abonament-12-sedinte",
+          "name": "Abonament 12 sedinte",
+          "detail": "3 luni",
+          "price": 570,
+          "payable": true
+        },
+        {
+          "id": "abonament-24-sedinte",
+          "name": "Abonament 24 sedinte",
+          "detail": "6 luni",
+          "price": 1080,
+          "payable": true
+        },
+        {
+          "id": "abonament-32-sedinte",
+          "name": "Abonament 32 sedinte",
+          "detail": "8 luni",
+          "price": 1400,
+          "payable": true
+        },
+        {
+          "id": "abonament-45-sedinte",
+          "name": "Abonament 45 sedinte",
+          "detail": "12 luni",
+          "price": 1920,
           "payable": true
         }
       ],
