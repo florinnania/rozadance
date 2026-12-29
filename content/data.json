@@ -311,16 +311,16 @@
       "items": [
         {
           "id": "ad-lunar",
-          "name": "Abonament lunar",
-          "detail": "8 ședințe",
-          "price": 350,
+          "name": "Abonament 4 sed",
+          "detail": "Lunar",
+          "price": 220,
           "payable": true
         },
         {
           "id": "ad-12",
-          "name": "Abonament 12 ședințe",
-          "detail": "pe lună",
-          "price": 450,
+          "name": "Abonament 8 sed",
+          "detail": "2 luni",
+          "price": 398,
           "payable": true
         },
         {
