@@ -398,6 +398,12 @@
           "name": "Couples Premium 12 sedinte",
           "detail": "3 luni",
           "price": 900
+        },
+        {
+          "id": "abonament-anual-cupluri",
+          "name": "Abonament anual cupluri",
+          "price": 3000,
+          "payable": true
         }
       ],
       "notes": [
